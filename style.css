@@ -12,7 +12,7 @@ body{
 .e1 {
 font-size: 50px;
   color: coral;
-  text-shadow: 0;
+  text-shadow: none;
   transition: .33s;
 }
 .e1:hover{

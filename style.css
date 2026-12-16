@@ -9,12 +9,12 @@ body{
 	color: #202020;
 }
 
-.ex1 {
+.e1 {
 font-size: 50px;
   color: coral;
   text-shadow: 0;
   transition: .33s;
 }
-.ex1:hover{
+.e1:hover{
 	text-shadow: 1px 3px black, 2px 5px black, 3px 7px black;
 }

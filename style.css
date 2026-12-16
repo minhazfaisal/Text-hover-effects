@@ -18,3 +18,13 @@ font-size: 50px;
 .e1:hover{
 	text-shadow: 1px 3px black, 2px 5px black, 3px 7px black;
 }
+
+.e2{
+	text-shadow: 2px 2px 5px red;
+}
+
+.e3{
+	color: white;
+  	text-shadow: 2px 2px 4px #000000;
+}
+	
